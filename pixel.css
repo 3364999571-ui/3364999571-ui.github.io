@@ -75,6 +75,7 @@
 #profile-section-3 .method-list strong{font-weight:600;min-width:0}
 #profile-section-3 .method-list small{grid-column:2;font-size:12px;color:#617c88;overflow-wrap:anywhere}
 @media(max-width:600px){#profile-section-3 .method-list li{grid-template-columns:35px minmax(0,1fr);gap:3px 6px;padding:13px 10px;font-size:15px}}
+
 /* 百度网盘作品档案 */
 .baidu-case { overflow-wrap: anywhere; }
 .baidu-case .baidu-subtitle { font-size: 1.2em; }
@@ -115,4 +116,24 @@
 @media (max-width: 700px) {
   .baidu-case :is(.baidu-overview, .baidu-pair, .baidu-roles, .baidu-branches, .baidu-gallery) { grid-template-columns: minmax(0, 1fr); }
   .baidu-case .baidu-gallery figure { margin-inline: 0; }
+}
+
+/* 广告人文化集团实习档案 */
+.admen-case { overflow-wrap: anywhere; }
+.admen-case .admen-file { padding: clamp(1rem, 4vw, 2rem); margin-top: 1rem; background: #e8f2f7; border: 2px solid #34424b; box-shadow: 4px 4px #c5dce6; }
+.admen-case .admen-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+.admen-case .admen-panel { border: 1px solid #adc1ca; padding: 1rem; background: #fffaf0; }
+.admen-case .admen-cover, .admen-case .admen-placeholder { display: grid; place-content: center; text-align: center; padding: .8rem; background: #eef3f6; }
+.admen-case .admen-green { background: #e8efdf; }
+.admen-case .admen-placeholder { aspect-ratio: 4 / 3; border: 1px dashed #92a4af; }
+.admen-case .admen-image { cursor: zoom-in; padding: 0; width: 100%; }
+.admen-case .admen-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+.admen-case figure { margin: 0; }
+.admen-case .admen-tags { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.admen-case .admen-tags li, .admen-case .admen-flow li { background: #fbefca; padding: .3rem .65rem; border: 1px solid #cabc91; }
+.admen-case .admen-flow { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .6rem; list-style: none; padding: 0; }
+.admen-case .admen-examples div { display: grid; grid-template-columns: 2fr 3fr; gap: .5rem; padding: .6rem 0; border-top: 1px solid #adc1ca; }
+.admen-case .admen-examples dd { margin: 0; }
+@media(max-width: 650px) {
+  .admen-case :is(.admen-grid, .admen-flow, .admen-examples div) { grid-template-columns: minmax(0,1fr); }
 }
