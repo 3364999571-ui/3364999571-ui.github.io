@@ -29,6 +29,7 @@ function admenPage(project) {
       ${admenTags(['品牌研究','消费者洞察','竞品分析','营销策划','策略呈现','项目协作'])}</section>
       ${admenSection('我的工作内容', `<div class="admen-grid">${work.map(([title,body])=>`<div class="admen-panel"><h3>${title}</h3><p>${body}</p></div>`).join('')}</div>`)}
       ${admenSection('商业项目档案', `<div class="admen-grid">${projects.map((p,i)=>`<article class="admen-panel"><div class="admen-cover ${i===0?'admen-green':''}"><small>PROJECT 0${i+1}</small><strong>${p.subtitle || p.title}</strong></div><h3>${p.title}</h3><p class="caption">${date}｜${p.type}</p>${p.id==='leapmotor'?`<p>${p.intro}</p>${admenTags(p.tags)}`:''}<a class="button" href="${admenLink(p.id)}">查看项目详情 →</a></article>`).join('')}</div>`)}
+      ${admenSection('小红书商业化运营专项研究', `<div class="admen-panel"><div class="admen-cover"><strong>内容价值 → 平台能力 → 用户触达 → 数据反馈</strong></div><h3>从内容价值到有效触达</h3><p>结合品牌项目传播需求，开展小红书商业化平台专项学习，完成广告操作流程研究、模拟创编、数据分析及个人消费者洞察。</p>${admenTags(['商业化运营','品牌研究','消费者洞察','数据分析','SOP沉淀'])}<p>7 个学习阶段 · 13 项参考 SOP · 3 项核心洞察 · 22 页汇报</p><a class="button" href="redbook-research.html">查看研究详情 →</a></div>`)}
       ${admenSection('实习工作纪实', admenGallery([{label:'广告人文化集团办公环境',src:'assets/admen/office.jpg'},...photos]))}
       ${admenSection('我的实习成长', '<h3>从想出一个好创意，到理解一个创意为什么成立。</h3><p>过去，我更多关注创意的独特性与表达效果。</p><p>在真实商业项目中，我开始学习从品牌需求、消费者洞察、项目预算及实际执行条件出发，思考创意背后的策略逻辑。</p><p>我希望自己不仅是创意的生产者，也能够成为问题的发现者与解决者。</p><p>实习进行中，更多商业实践持续更新……</p>')}`;
   } else if (project.id === 'leapmotor') {
